@@ -1,0 +1,1 @@
+const t="#ffe4e6",s="#fecdd3",e="#fb7185",f="#f43f5e",a="#e11d48",n="#be123c",o="linear-gradient(to right, #e11d48, #db2777, #f97316)",c="linear-gradient(to bottom right, #f43f5e, #f97316)",R="linear-gradient(to right, #fff1f2, #fff7ed)";export{o as B,R as H,c as I,f as R,t as a,a as b,s as c,e as d,n as e};
